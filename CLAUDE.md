@@ -77,6 +77,14 @@ Chi tiết đầy đủ ở skill `.claude/skills/beat-cut-showcase/SKILL.md`. T
 - Có 1 clip dùng speed curve (Tùy chỉnh) và 1 transition ở giữa. Không chữ, không sticker, hình sạch.
 - Kết bằng outro TikTok @username.
 
+---
+
+## Các style edit theo nhịp (cùng một bài nhạc, có code dựng sẵn ở `tools/beat-edit/`)
+- `beat-punch`: zoom giật mỗi beat; chớp trắng, rung và tách màu RGB ở phách mạnh; whip blur.
+- `before-after-text`: trắng đen, chữ pop từng cụm, đếm ngược 3-2-1, drop ra màu kèm chữ "SAU" vàng và sparkle.
+- `photo-flash`: mỗi beat một tấm polaroid kèm flash, đóng băng khung ở phách mạnh, kết bằng polaroid "NEW HAIR".
+- `split-grid`: chia 2, 3 rồi lưới 2x2 theo beat; drop về full màn hình.
+
 ## Quy tắc chung khi áp dụng
 1. Mỗi câu thoại có một sticker meme hợp cảm xúc: ngạc nhiên → shock, đồng ý → 👍, chú ý → ☝️, suy nghĩ → 🤔, kết → 💗/🫶.
 2. Sticker luôn được tách nền và có viền trắng dày.
