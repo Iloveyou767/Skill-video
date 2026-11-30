@@ -153,6 +153,23 @@
 - Watermark logo **"GM VISUALS"** bạc/vàng mờ ở giữa phía dưới, xuất hiện suốt video.
 - Outro TikTok có logo tròn của kênh, dòng "Khám phá thêm các nhà sáng tạo trên TikTok" và thanh tìm kiếm @username.
 
+**Hiệu ứng chuyển cảnh (soi từng frame tại các điểm cắt)**
+Video có khoảng 20 lần chuyển cảnh trong 9s. Các kiểu dưới đây được trộn xen kẽ, không dùng một kiểu suốt video:
+
+1. **Whip pan / motion blur ngang** (dùng nhiều nhất): 2–3 frame cuối của shot cũ nhoè ngang theo hướng lia máy, shot mới vào luôn đã nét. Hướng lia của 2 shot nên cùng chiều. Trong CapCut: chuyển cảnh "Lia trái/phải" (Swipe/Whip) hoặc keyframe vị trí kèm "Làm mờ chuyển động" (Motion blur), dài 0,1–0,2s.
+2. **Dip tối (exposure dip)**: frame đầu của shot mới **tối hẳn** rồi sáng lên trong khoảng 3–4 frame (0,1s), giống đèn vừa bật. Dùng khi đi từ cảnh sáng sang hành lang hoặc góc tối. CapCut: "Mờ đen" (Dip to black) rút cực ngắn, hoặc keyframe độ sáng từ -60 về 0.
+3. **Blur-in (vào từ mờ)**: shot mới mở bằng 1–2 frame mờ/nhoè rồi nét ngay (cảnh món ăn, kệ gấu bông). Hợp với các shot cận sản phẩm. CapCut: "Mờ" (Blur) 0,1s, hoặc keyframe Gaussian blur từ 30 về 0.
+4. **Zoom blur / radial blur (lao vào)**: tâm hình giữ nét, xung quanh nhoè toả tròn, máy như lao thẳng vào cảnh mới (dùng ở shot kệ trưng bày cuối). Dùng cho cú cắt mạnh hoặc shot kết. CapCut: "Thu phóng" (Zoom in) hoặc "Kéo vào", kèm hiệu ứng "Làm mờ xuyên tâm".
+5. **Hard cut đúng beat**: cắt thẳng không hiệu ứng, chuyển cảnh nhờ chuyển động máy (hai shot cùng hướng dolly). Dùng ở đầu video và giữa các shot đồ uống, món ăn.
+6. **Lặp shot nhấn beat (stutter)**: cùng một cảnh cắt 2–3 lần liên tiếp với độ zoom hoặc góc lệch nhẹ (kệ gấu bông), mỗi lần khoảng 0,2s, rơi đúng các tiếng trống.
+7. **Speed ramp**: trong shot thì chạy chậm (khoảng 0,5x), sát điểm cắt thì tăng vọt (3–5x) và nối vào whip pan. CapCut: Tốc độ → Đường cong → "Montage" hoặc "Hero".
+
+**Quy tắc chuyển cảnh**
+- Mọi điểm cắt rơi đúng beat. Hiệu ứng dài tối đa 0,2s để giữ nhịp nhanh.
+- Không dùng chuyển cảnh kiểu "slide/xoay 3D/lật trang" lòe loẹt: chỉ dùng blur, dip tối, zoom và hard cut.
+- Xen kẽ các kiểu: whip → dip tối → hard cut → blur-in → whip…, và dành zoom blur cho cú chuyển cuối hoặc khoảnh khắc cao trào.
+- Watermark và logo đứng yên, không bị nhoè theo chuyển cảnh.
+
 **Khi nào dùng**: review quán cà phê, nhà hàng, shop, không gian, hoặc video giới thiệu thương hiệu cần sang và ngắn. Không chèn mèo meme hay chữ to; nếu cần chữ thì chỉ dùng tên quán, font mảnh, tối đa 1–2 dòng.
 
 ---
