@@ -1,4 +1,4 @@
-# Bộ style hiệu ứng & emoji (rút từ 5 video mẫu)
+# Bộ style hiệu ứng & emoji (rút từ 6 video mẫu)
 
 > Claude: khi làm video/kịch bản/edit cho chủ repo này, LUÔN áp dụng bộ style dưới đây (hiệu ứng, màu chữ, sticker meme, emoji). Trả lời bằng tiếng Việt.
 
@@ -131,6 +131,32 @@
 
 ---
 
+## Video 6 – kiểu "cinematic review quán / không gian" (@gmvisuals9029, 12s, quán Ôm Sữa)
+
+**Không có chữ, không sticker**: chỉ có hình đẹp, cắt nhanh theo nhạc.
+
+**Nhịp dựng**
+- Rất ngắn: khoảng 9s cảnh và 3s outro. Mỗi shot dài **0,3–1s**, cắt đúng beat nhạc. Có chỗ cắt dồn liên tục (0,03s) để tạo cảm giác giật/flash.
+- Thứ tự shot: mặt tiền và biển hiệu có logo → lướt vào không gian bên trong → các góc decor (tranh, kệ gấu bông, đèn) → món ăn, đồ uống → logo trên tường → kệ trưng bày.
+
+**Chuyển cảnh & chuyển động**
+- **Motion blur / whip**: lia máy nhanh, cảnh nhoè ngang để nối shot.
+- **Speed ramp**: đi chậm rồi vụt nhanh sang góc mới. Máy chủ yếu tiến thẳng (dolly in) hoặc trượt ngang.
+- Zoom hoặc đẩy cận món ăn và đồ uống, dùng **xóa phông (bokeh)**, góc thấp sát mặt bàn.
+- Lặp một shot 2–3 lần với độ zoom khác nhau (kệ gấu bông) để nhấn beat.
+
+**Màu (color grade)**
+- Tông **ấm vàng cam / be nâu**, highlight kem, bóng đổ nâu đậm, tương phản vừa. Cảm giác ấm cúng, hơi film.
+- Đèn rọi tạo vệt sáng trên tường được giữ làm điểm nhấn. Cảnh ngoài trời đêm thì tối hơn nhưng vẫn giữ tông ấm.
+
+**Nhận diện**
+- Watermark logo **"GM VISUALS"** bạc/vàng mờ ở giữa phía dưới, xuất hiện suốt video.
+- Outro TikTok có logo tròn của kênh, dòng "Khám phá thêm các nhà sáng tạo trên TikTok" và thanh tìm kiếm @username.
+
+**Khi nào dùng**: review quán cà phê, nhà hàng, shop, không gian, hoặc video giới thiệu thương hiệu cần sang và ngắn. Không chèn mèo meme hay chữ to; nếu cần chữ thì chỉ dùng tên quán, font mảnh, tối đa 1–2 dòng.
+
+---
+
 ## Quy tắc chung khi áp dụng
 1. Mỗi câu thoại có một sticker meme hợp cảm xúc: ngạc nhiên → shock, đồng ý → 👍, chú ý → ☝️, suy nghĩ → 🤔, kết → 💗/🫶.
 2. Sticker luôn được tách nền và có viền trắng dày.
@@ -142,3 +168,4 @@
 8. Chọn tông theo chủ đề: meme vui, mẹo nhanh → style video 1, 2 hoặc 3 (mèo meme, chữ vàng viền đen). Nội dung "khoá học / chuyên nghiệp / affiliate" → style video 4 hoặc 5 (nền đỏ đen, pill tiêu đề, mèo tím 3D, thẻ "Phao…" tổng kết).
 9. Video dạng bài học nên kết bằng **thẻ tổng kết đánh số (01, 02, 03…)** kèm nút "Lưu ngay", sau đó CTA "Follow" và bìa khoá "AFFILIATE ĐẠI CƯƠNG".
 10. Watermark TikTok kèm @username luôn nằm ở góc (trái trên hoặc phải dưới).
+11. Video review quán, không gian hoặc thương hiệu dùng style video 6: cinematic, không meme, cắt nhanh theo beat, màu ấm. Quy tắc 1–6 (sticker, chữ nhấn) **không áp dụng** cho style này.
