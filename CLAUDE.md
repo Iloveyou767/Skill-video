@@ -131,7 +131,9 @@
 
 ---
 
-## Video 6 – kiểu "cinematic review quán / không gian" (@gmvisuals9029, 12s, quán Ôm Sữa)
+## Video 6 – skill "speed ram": kiểu cinematic review quán / không gian (@gmvisuals9029, 12s, quán Ôm Sữa)
+
+> Bản đầy đủ nằm ở skill `.claude/skills/speed-ram/SKILL.md`. Khi chủ repo nói "speed ram" thì dùng style này.
 
 **Không có chữ, không sticker**: chỉ có hình đẹp, cắt nhanh theo nhạc.
 
