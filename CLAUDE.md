@@ -67,6 +67,16 @@
 
 ---
 
+---
+
+## Video 3 – kiểu "beat-cut showcase kiểu tóc" (@hoangtungnam28, 18s)
+Chi tiết đầy đủ ở skill `.claude/skills/beat-cut-showcase/SKILL.md`. Tóm tắt:
+- Nhiều take của một người mẫu ngồi ghế salon, có cảnh wide xen cảnh cận mặt (zoom khoảng 160%).
+- Nhạc trend trích xuất từ video khác, tắt tiếng gốc, mọi điểm cắt khớp beat.
+- Nhịp: wide chậm (cứ 2s một cắt), rồi **flash cut cận mặt khoảng 0.2s/cảnh** (7–8 cảnh), rồi **whip blur ngang**, rồi wide chậm, rồi flash cut lần 2, rồi wide kết.
+- Có 1 clip dùng speed curve (Tùy chỉnh) và 1 transition ở giữa. Không chữ, không sticker, hình sạch.
+- Kết bằng outro TikTok @username.
+
 ## Quy tắc chung khi áp dụng
 1. Mỗi câu thoại có một sticker meme hợp cảm xúc: ngạc nhiên → shock, đồng ý → 👍, chú ý → ☝️, suy nghĩ → 🤔, kết → 💗/🫶.
 2. Sticker luôn được tách nền và có viền trắng dày.
