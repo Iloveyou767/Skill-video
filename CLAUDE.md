@@ -1,4 +1,4 @@
-# Bộ style hiệu ứng & emoji (rút từ 2 video mẫu)
+# Bộ style hiệu ứng & emoji (rút từ 5 video mẫu)
 
 > Claude: khi làm video/kịch bản/edit cho chủ repo này, LUÔN áp dụng bộ style dưới đây (hiệu ứng, màu chữ, sticker meme, emoji). Trả lời bằng tiếng Việt.
 
@@ -67,6 +67,70 @@
 
 ---
 
+## Video 3 – kiểu "quay thật + hướng dẫn CapCut, chữ vàng nghiêng" (@kieneditcuong, 43s, chủ đề zoom sản phẩm)
+
+**Bố cục**
+- Mở bằng cảnh quay thật (bàn setup, đèn ring, tay cầm điện thoại, sản phẩm thật). Sau đó chuyển sang quay màn hình CapCut, đặt trong **khung iPhone** nổi trên nền mờ (blur chính cảnh quay).
+- Kết bằng ảnh chụp màn hình trang TikTok của sản phẩm, rồi outro TikTok có @username.
+
+**Chữ**
+- Font tròn đậm, **vàng/kem viền đen dày**, đặt **nghiêng chéo** theo góc khung hình, chia 2 dòng ("Ối dồi ôi", "Giữ cố định / góc quay", "Cứ quay / bình thường").
+- Chữ thoại kéo dài để tạo nhịp vui: "Kéoooooo".
+- Câu CTA ở cuối dùng chữ **trắng viền xanh lá**: "Vào kênh Học Zoom Out", "Follow cùng học affiliate".
+
+**Chỉ dẫn & sticker**
+- ⬅️➡️ Mũi tên trắng viền đen chéo hai bên để chỉ thao tác "kéo giãn".
+- Mèo cam giơ hai tay 👍👍 vàng bay vào đúng chỗ cần bấm (thay cho vòng tròn đỏ).
+- Mèo đeo kính đọc sách 💡❗ (mascot) hiện ở góc trên khi giới thiệu sản phẩm.
+- Ở cảnh CTA cuối dùng nhiều mèo meme cùng lúc (mèo kêu, mèo trắng 👍, mèo meme nhỏ) chèn quanh ảnh chụp màn hình.
+
+---
+
+## Video 4 – kiểu "3D sản phẩm sang trọng, nền đỏ đen" (@kieneditcuong, 49s, chủ đề setup bàn quay)
+
+**Nền và không khí**
+- Nền **đỏ rượu vang (#5A0010 đến #8B0018) chuyển sang đen**, có vignette tối, sang và điện ảnh.
+- Dùng cảnh **3D render**: chai serum kem nắp vàng, bàn tối, đèn, decor khối hình học tối màu.
+- Đường dẫn trực quan: tia sáng của đèn, vòng sáng vàng dưới chân sản phẩm, đường kẻ nét đứt, lưới **tỷ lệ 1/3** màu vàng đồng.
+
+**Chữ / nhãn**
+- Tiêu đề từng bước đặt trong **thẻ (pill) bo góc nền đỏ sẫm, viền đỏ/vàng mờ**, chữ vàng kem; phần từ phụ in **nghiêng** ("3 điểm *bàn quay*", "Xoay 1 nhịp *dứt khoát*").
+- Nhãn số liệu nhỏ như "45°" và "1/3" đặt trong ô bo góc nằm ngay trên hình.
+- Có so sánh 2 cột "Bão đơn" (trắng) và "hàng chợ" (đỏ nghiêng).
+
+**Mascot**
+- **Mèo tím 3D đeo tai nghe đỏ, áo khoác đỏ đen** (mascot thương hiệu): thỉnh thoảng thò ra cạnh pill tiêu đề hoặc đứng cạnh sản phẩm.
+
+**Tổng kết & CTA**
+- Một thẻ tổng kết kiểu kính mờ (glass card): tiêu đề "Phao Setup Bàn Quay", các mục "01. / 02. / 03." hiện lần lượt, có nút "Lưu học đến".
+- Bìa khoá học 3D "AFFILIATE ĐẠI CƯƠNG", tiêu đề "KIÊN EDIT CƯỜNG", nút đỏ bo tròn "FOLLOW XEM TẬP 06".
+- Outro TikTok có @username.
+
+---
+
+## Video 5 – kiểu "HUD tech nền đỏ đen + mèo tím, phụ đề chạy" (@kieneditcuong, 52s, chủ đề thông số xuất CapCut)
+
+**Nền & khung**
+- Nền đỏ đen như video 4, phủ thêm **thanh HUD** mỏng ở trên cùng: chữ mono nhỏ kiểu "● CẢNH BÁO · VIDEO MỜ = 0 ĐƠN", "● CAPCUT · BƯỚC 01 & 02", góc phải ghi "9:16 · 30FPS", kèm thanh tiến trình đỏ.
+- Có **phụ đề chạy ở đáy** trong hộp tối viền mờ, chữ trắng in hoa và từ khoá tô **vàng** (CAPCUT, 1080P, TIKTOK) hoặc **đỏ** (LƯỚT MẶT DẸP, AI ULTRA HD).
+
+**Hook**
+- Chữ lớn **đỏ cam viền trắng/vàng**: "LƯỚT MẶT DẸP / 0 ĐƠN" đặt đè mèo tím đang facepalm. Tem đỏ nghiêng "0 ĐƠN!" giống con dấu.
+- Thẻ tiêu đề lớn viền vàng: "BỘ THÔNG SỐ CAPCUT", phụ đề vàng "NÉT CĂNG · CHUẨN RA ĐƠN".
+- Mở đầu là thẻ so sánh "CHẤT VẢI / CHẤT KEM" (icon trong ô tối) có nhãn REC kiểu máy quay.
+
+**Hướng dẫn**
+- Ảnh chụp màn hình cài đặt trong khung điện thoại đen. **Pill tiêu đề bước** viền vàng hoặc đỏ: "01 · 4K → 1080P", "02 · KHUNG HÌNH: 60FPS", "03 · MBPS: CAO NHẤT", "04C · TẮT HDR THÔNG MINH".
+- **Tay robot/găng đỏ đen 3D** trỏ vào đúng thanh trượt hoặc công tắc; dòng đang chọn sáng viền vàng (glow).
+- Mèo tím mascot thò đầu ở mép trái khung điện thoại suốt phần hướng dẫn.
+- Tem đỏ nghiêng "TẮT SẠCH 3 NÚT!" và tem vàng nghiêng "NÉT CĂNG ĐÉT!" khi hoàn thành bước.
+
+**Tổng kết & CTA**
+- Thẻ "★ PHAO XUẤT FILE" viền vàng: các dòng đánh số 01–04 trong ô vàng hoặc đỏ, từ khoá tô màu, nút vàng "★ LƯU NGAY", có tay chỉ vào nút.
+- Bìa khoá "AFFILIATE ĐẠI CƯƠNG" và nút đỏ "★ FOLLOW NGAY". Outro TikTok có hiệu ứng glitch (viền đỏ/cyan) rồi hiện @username.
+
+---
+
 ## Quy tắc chung khi áp dụng
 1. Mỗi câu thoại có một sticker meme hợp cảm xúc: ngạc nhiên → shock, đồng ý → 👍, chú ý → ☝️, suy nghĩ → 🤔, kết → 💗/🫶.
 2. Sticker luôn được tách nền và có viền trắng dày.
@@ -75,3 +139,6 @@
 5. Phần hướng dẫn giữ một mascot cố định ở góc.
 6. Rắc thêm ✨ ❗ ⭐ để màn hình không bị trống.
 7. Kết video bằng outro TikTok có @username.
+8. Chọn tông theo chủ đề: meme vui, mẹo nhanh → style video 1, 2 hoặc 3 (mèo meme, chữ vàng viền đen). Nội dung "khoá học / chuyên nghiệp / affiliate" → style video 4 hoặc 5 (nền đỏ đen, pill tiêu đề, mèo tím 3D, thẻ "Phao…" tổng kết).
+9. Video dạng bài học nên kết bằng **thẻ tổng kết đánh số (01, 02, 03…)** kèm nút "Lưu ngay", sau đó CTA "Follow" và bìa khoá "AFFILIATE ĐẠI CƯƠNG".
+10. Watermark TikTok kèm @username luôn nằm ở góc (trái trên hoặc phải dưới).
