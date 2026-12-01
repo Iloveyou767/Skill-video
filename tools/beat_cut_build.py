@@ -43,45 +43,43 @@ END = [("2104", 4.4, 10, 1.05, 1.20, "wide")]
 GROUPS = [W1 + BURST1, W2 + BURST2, END]
 WHIP = 0.25  # seconds of hblur whip between groups
 
-# ---------- face centre for close-up crops ----------
-casc = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
-prof = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_profileface.xml")
-def face_center(src, t):
-    cap = cv2.VideoCapture(SRC[src]); cap.set(cv2.CAP_PROP_POS_MSEC, t * 1000)
-    ok, f = cap.read(); cap.release()
-    if not ok: return 0.45, 0.33
-    if f.shape[1] > f.shape[0]:  # opencv may not auto-rotate; sources are rotation=-90
-        f = cv2.rotate(f, cv2.ROTATE_90_CLOCKWISE)
-    g = cv2.cvtColor(f, cv2.COLOR_BGR2GRAY)
-    best = None
-    for c in (casc, prof):
-        for flip in (False, True):
-            gg = cv2.flip(g, 1) if flip else g
-            for (x, y, w, h) in c.detectMultiScale(gg, 1.1, 5, minSize=(150, 150)):
-                if flip: x = g.shape[1] - x - w
-                if best is None or w * h > best[2] * best[3]: best = (x, y, w, h)
-    if best is None: return 0.45, 0.33
-    x, y, w, h = best
-    return (x + w / 2) / g.shape[1], (y + h * 0.35) / g.shape[0]  # a bit up: include hair
+# ---------- subject-centred rendering (head tracked per frame by track.py) ----------
+import numpy as np
+TRACK = {n: np.array(json.load(open(f"{WD}/track_{n}.json"))) for n in SRC}
+TX, TY = 0.5, 0.40          # head centre always lands here on screen -> subject stays put across cuts
+ZMAX = 2.4
+def read_frames(src, ss, n):
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{ss}", "-i", SRC[src], "-vf", f"scale={W}:{H},fps={FPS}",
+                          "-frames:v", str(n), "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)
 
-# ---------- render segments ----------
 def render(i, shot, dur, extra=0.0):
     src, ss, _, z0, z1, kind = shot
-    d = dur + extra
+    n = round((dur + extra) * FPS)
+    fr = read_frames(src, ss, n)
+    n = len(fr)
+    tr = TRACK[src]; base = round(ss * FPS)
+    heads = np.array([tr[min(base + k, len(tr) - 1)] for k in range(n)])
+    hx, hy, hh = heads[:, 0], heads[:, 1], heads[:, 3]
+    # zoom needed so the crop can sit with the head exactly at (TX,TY) without leaving the frame
+    need = max(np.max(TX / hx), np.max((1 - TX) / (1 - hx)), np.max(TY / hy), np.max((1 - TY) / (1 - hy)))
+    if kind == "close":   # same head size in every close-up
+        z0 = z1 = max(z0, 0.40 / float(np.median(hh)))
+    lift = max(0.0, need - min(z0, z1))
+    z0, z1 = min(z0 + lift, ZMAX), min(z1 + lift, ZMAX)
     p = f"{WD}/s{i:02d}.mp4"
-    if kind == "close":
-        cx, cy = face_center(src, ss)
-        cw, ch = W / z0, H / z0
-        x = min(max(cx * W - cw / 2, 0), W - cw); y = min(max(cy * H - ch / 2, 0), H - ch)
-        vf = f"scale={W}:{H},crop={cw:.0f}:{ch:.0f}:{x:.0f}:{y:.0f},scale={W}:{H}"
-    else:  # slow push-in centred slightly high
-        vf = (f"scale={W}:{H},fps={FPS},"
-              f"scale=w='{W}*({z0}+({z1}-{z0})*t/{d:.3f})':h='{H}*({z0}+({z1}-{z0})*t/{d:.3f})':eval=frame,"
-              f"crop={W}:{H}:(iw-{W})/2:(ih-{H})*0.4")
-    vf += f",fps={FPS},setsar=1,eq=contrast=1.06:saturation=1.08"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{ss}", "-i", SRC[src], "-frames:v", str(round(d * FPS)),
-                    "-vf", vf, "-an", "-c:v", "libx264", "-crf", "16", "-preset", "fast",
-                    "-pix_fmt", "yuv420p", p], check=True)
+    enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
+                            "-r", str(FPS), "-i", "-", "-vf", "eq=contrast=1.06:saturation=1.08,setsar=1",
+                            "-c:v", "libx264", "-crf", "16", "-preset", "fast", "-pix_fmt", "yuv420p", p], stdin=subprocess.PIPE)
+    for k in range(n):
+        z = z0 + (z1 - z0) * k / max(n - 1, 1)
+        cw, ch = W / z, H / z
+        x = min(max(hx[k] * W - TX * cw, 0), W - cw)
+        y = min(max(hy[k] * H - TY * ch, 0), H - ch)
+        M = np.float32([[z, 0, -x * z], [0, z, -y * z]])   # sub-pixel crop+scale, no jitter
+        enc.stdin.write(cv2.warpAffine(fr[k], M, (W, H), flags=cv2.INTER_CUBIC).tobytes())
+    enc.stdin.close(); enc.wait()
+    print(f"seg {i:02d} {src}@{ss} {kind} zoom {z0:.2f}->{z1:.2f}")
     return p
 
 beat_pos = 0.0
@@ -124,7 +122,7 @@ for li, line in enumerate(lines):
     words = line.split()
     full_w = font.getlength(line)
     x0 = (W - full_w) / 2
-    y = 300 + li * 82
+    y = 220 + li * 82
     for k in range(len(words)):
         part = " ".join(words[:k + 1])
         t_on = t_cta + wi * B / 2
