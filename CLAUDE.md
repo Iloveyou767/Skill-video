@@ -75,3 +75,12 @@
 5. Phần hướng dẫn giữ một mascot cố định ở góc.
 6. Rắc thêm ✨ ❗ ⭐ để màn hình không bị trống.
 7. Kết video bằng outro TikTok có @username.
+
+---
+
+## Video 4 – kiểu "POV thợ makeup biến hình khách" (@my.dimakeup, 3 video ~60–70s)
+Công thức đầy đủ: `.claude/skills/pov-makeup-transformation/SKILL.md`. Tóm tắt:
+- **POV**: action cam góc rộng, đặt thấp nhìn hắt lên (luôn thấy quạt trần), góc thứ nhất của thợ (thấy tay, đùi, khay đồ). Khách nhìn thẳng ống kính khi trò chuyện.
+- **Cấu trúc**: Hook 3s → POV chuẩn bị đồ → khách mở cửa bước vào → mặt mộc + trò chuyện → các bước makeup (mỗi bước 1–2s) → flash mặt mộc → reveal ở góc chụp (tim tay, che miệng cười) → quét QR (mèo 💰) + "10 điểm" → khách ra về + "FOLLOW MÌNH ĐỂ KHÔNG BỎ LỠ NHỮNG TẬP TIẾP THEO NHÉ! 🤍" → end card @username. Cảnh ra về và cảnh vào dùng chung cửa để video loop.
+- **Hook**: chữ vàng viền đen, nghiêng, zoom-in có bóng mờ, kèm mèo sốc ❗❗. Ba mẫu: câu hỏi tò mò + show kết quả trước / mâu thuẫn ("Đi tiệc thôi mà gửi layout makeup cô dâu") / thử thách + dịp ("Thử hoá nàng thơ đi dự lễ tốt nghiệp bạn thân").
+- **Giữa video không chữ, không phụ đề**, chỉ hard cut/jump cut theo nhịp. Nhấn bằng cảm xúc thật và tương phản ánh sáng before/after.
